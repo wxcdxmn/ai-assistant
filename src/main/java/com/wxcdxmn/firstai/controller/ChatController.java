@@ -1,4 +1,4 @@
-package com.wxcdxmn.firstai.controller;
+package com.wxcdxmn.aiassistant.controller;
 
 import com.wxcdxmn.firstai.service.ChatService;
 import org.springframework.web.bind.annotation.GetMapping;

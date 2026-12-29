@@ -11,9 +11,9 @@
     </parent>
 
     <groupId>com.wxcdxmn</groupId>
-    <artifactId>first-ai-project</artifactId>
+    <artifactId>ai-assistant</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>first-ai-project</name>
+    <name>ai-assistant</name>
     <description>基于 Spring AI 的个人大模型应用实践</description>
 
     <properties>

@@ -5,7 +5,7 @@ server:
 
 spring:
   application:
-    name: first-ai-project
+    name: ai-assistant
   ai:
     openai:
       base-url: https://api.deepseek.com

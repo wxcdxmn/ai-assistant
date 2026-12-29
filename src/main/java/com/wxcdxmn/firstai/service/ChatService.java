@@ -1,4 +1,4 @@
-package com.wxcdxmn.firstai.service;
+package com.wxcdxmn.aiassistant.service;
 
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.stereotype.Service;
