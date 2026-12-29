@@ -1,0 +1,21 @@
+server:
+  port: 8088
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: first-ai-project
+  ai:
+    openai:
+      base-url: https://api.deepseek.com
+      # 通过环境变量注入，避免把密钥写进仓库
+      api-key: ${DEEPSEEK_API_KEY:}
+      chat:
+        options:
+          model: deepseek-chat
+          temperature: 0.7
+
+logging:
+  level:
+    org.springframework.ai: info
