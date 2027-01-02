@@ -16,6 +16,12 @@ spring:
           model: deepseek-chat
           temperature: 0.7
 
+# 知识库 embedding 服务：复用本地 Ollama 的 OpenAI 兼容接口
+assistant:
+  rag:
+    base-url: http://localhost:11434
+    embedding-model: bge-m3
+
 logging:
   level:
     org.springframework.ai: info
